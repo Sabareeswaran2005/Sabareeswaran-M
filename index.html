@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabareeswaran M — Portfolio</title>
+  <meta name="description" content="Portfolio of Sabareeswaran M — B.E. Electronics &amp; Communication Engineering student building embedded systems, IoT, PCB, and web software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Nunito:wght@400;700&family=Open+Sans:wght@400;600;700&family=Raleway:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky navigation bar revealed on scroll -->
+  <div class="top-bar" id="top-bar" aria-hidden="true">
+    <div class="container top-bar-inner">
+      <a href="#top" class="top-brand">
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <polygon points="20,2 37,11 37,29 20,38 3,29 3,11" stroke="currentColor" stroke-width="2.5"/>
+          <text x="20" y="25" text-anchor="middle" fill="currentColor" font-family="Montserrat, sans-serif" font-size="14" font-weight="800">SM</text>
+        </svg>
+        <span>SABAREESWARAN M</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <header id="top" class="hero">
+    <div class="hero-right-bg" aria-hidden="true"></div>
+
+    <div class="container hero-header">
+      <a href="#top" class="hero-logo" aria-label="Sabareeswaran M home">
+        <svg width="52" height="48" viewBox="0 0 56 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M28 3L51 15V37L28 49L5 37V15L28 3Z" stroke="currentColor" stroke-width="3.2"/>
+          <text x="28" y="32" text-anchor="middle" fill="currentColor" font-family="Montserrat, sans-serif" font-size="18" font-weight="800" letter-spacing="1">SM</text>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-toggle"
+        aria-expanded="false"
+        aria-controls="hero-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <img src="assets/icons/Group 8.svg" alt="" width="28" height="18">
+      </button>
+
+      <ul id="hero-nav" class="nav-menu hero-nav">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+      </ul>
+    </div>
+
+    <div class="container hero-body">
+      <div class="hero-copy">
+        <p class="hero-hi">Hi, I am</p>
+        <h1 class="hero-name">Sabareeswaran M</h1>
+        <p class="hero-role">ECE Student / Embedded &amp; Web Developer</p>
+
+        <div class="hero-mobile-divider" aria-hidden="true">
+          <svg width="170" height="12" viewBox="0 0 170 12" fill="none">
+            <line x1="0" y1="6" x2="62" y2="6" stroke="currentColor" stroke-width="2"/>
+            <path d="M72 2L78 10L85 2L92 10L98 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="108" y1="6" x2="170" y2="6" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <div class="hero-socials">
+          <a href="mailto:sabareeshwaran17@gmail.com" class="social-tile" aria-label="Email Sabareeswaran">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10h5v-2h-5c-4.34 0-8-3.66-8-8s3.66-8 8-8 8 3.66 8 8v1.43c0 .79-.71 1.57-1.5 1.57s-1.5-.78-1.5-1.57V12c0-2.76-2.24-5-5-5s-5 2.24-5 5 2.24 5 5 5c1.38 0 2.64-.56 3.54-1.47.65.89 1.77 1.47 2.96 1.47 1.97 0 3.5-1.6 3.5-3.57V12c0-5.52-4.48-10-10-10zm0 13c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/>
+            </svg>
+          </a>
+          <a href="https://github.com/Sabareeswaran2005" target="_blank" rel="noopener noreferrer" class="social-tile" aria-label="GitHub profile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sabareeswaran-m-" target="_blank" rel="noopener noreferrer" class="social-tile" aria-label="LinkedIn profile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap">
+        <img src="assets/me.png" alt="Sabareeswaran M" class="hero-portrait-img">
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Dark Intro Banner -->
+    <section class="intro-banner" aria-labelledby="intro-heading">
+      <div class="intro-watermark" aria-hidden="true">ECE</div>
+      <div class="container intro-inner">
+        <h2 id="intro-heading" class="intro-title">Continuous Learning &amp; Engineering</h2>
+        <p class="intro-text">
+          Motivated and enthusiastic Electronics and Communication Engineering student at Gnanamani College of Technology (2023–2027) with a strong interest in software development, embedded systems, IoT, and artificial intelligence. Passionate about building practical projects, collaborating in teams, and solving real-world engineering problems.
+        </p>
+        <p id="intro-more" class="intro-extra" hidden>
+          Education: B.E. Electronics &amp; Communication Engineering (CGPA: 6.8) · HSC at Government Higher Secondary School (62.5%) · SSLC at Thanthai Roever Matriculation School · Fluent in Tamil and English.
+        </p>
+        <button type="button" class="pipe-btn" id="read-more-btn" aria-expanded="false" aria-controls="intro-more">
+          Read More
+        </button>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="light-section">
+      <div class="container">
+        <div class="boxed-heading-wrap">
+          <h2 class="boxed-heading">About Me</h2>
+        </div>
+
+        <p class="centered-lead">
+          I build across the hardware–software boundary—from ultrasonic and ESP32 sensor systems to responsive HTML, CSS, and JavaScript interfaces. Across five hands-on internships and industrial trainings, I have gained experience in Embedded C, IoT data acquisition, VLSI fundamentals, and PCB manufacturing.
+        </p>
+
+        <div class="centered-action">
+          <a href="#portfolio" class="pipe-btn">Explore</a>
+        </div>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg width="170" height="12" viewBox="0 0 170 12" fill="none">
+            <line x1="0" y1="6" x2="62" y2="6" stroke="currentColor" stroke-width="2"/>
+            <path d="M72 2L78 10L85 2L92 10L98 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="108" y1="6" x2="170" y2="6" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <img src="assets/icons/136378-200 1.png" alt="" class="pillar-bg-icon" aria-hidden="true">
+            <h3 class="pillar-title">Web &amp; Software</h3>
+            <p class="pillar-desc">
+              Completed a 15-day Web Development Internship at Tech Vedhu building responsive, user-friendly interfaces with HTML, CSS, and JavaScript, supported by core programming in C and Python.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <img src="assets/icons/img_533288 1.png" alt="" class="pillar-bg-icon" aria-hidden="true">
+            <h3 class="pillar-title">Embedded &amp; IoT</h3>
+            <p class="pillar-desc">
+              Built real-time Arduino UNO and ESP32 sensor applications in Embedded C, backed by hands-on IoT and Embedded Systems internships at United SoftTech and Odugaatech Pvt. Ltd.
+            </p>
+          </article>
+
+          <article class="pillar-card pillar-card--center">
+            <img src="assets/icons/maintenance--v3 1.png" alt="" class="pillar-bg-icon" aria-hidden="true">
+            <h3 class="pillar-title">VLSI &amp; PCB Lab</h3>
+            <p class="pillar-desc">
+              Trained in VLSI design flow, digital circuits, and CMOS technology at SmartED, plus Electronics Manufacturing &amp; PCB Assembly at SASTRA Deemed University with the Ministry of Heavy Industries.
+            </p>
+          </article>
+        </div>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg width="170" height="12" viewBox="0 0 170 12" fill="none">
+            <line x1="0" y1="6" x2="62" y2="6" stroke="currentColor" stroke-width="2"/>
+            <path d="M72 2L78 10L85 2L92 10L98 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="108" y1="6" x2="170" y2="6" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <!-- Skills Section -->
+        <div id="skills" class="skills-wrap">
+          <div class="boxed-heading-wrap">
+            <h2 class="boxed-heading">Skills</h2>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-subheading">Using Now:</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 85 100" fill="none" aria-hidden="true">
+                    <path d="M42.5 4L81 26V74L42.5 96L4 74V26L42.5 4Z" fill="#00599C"/>
+                    <path d="M42.5 24C28.4 24 17 35.4 17 49.5C17 63.6 28.4 75 42.5 75C52 75 60.3 69.8 64.7 62L53.4 55.4C51.2 59.3 47.1 62 42.5 62C35.6 62 30 56.4 30 49.5C30 42.6 35.6 37 42.5 37C47.1 37 51.2 39.7 53.4 43.6L64.7 37C60.3 29.2 52 24 42.5 24Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <span class="skill-label">C</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+                    <path d="M47.4 10C28.3 10 29.5 18.3 29.5 18.3V26.9H47.7V29.5H22.2C22.2 29.5 10 28.1 10 47.4C10 66.7 20.6 66 20.6 66H27V57C27 57 26.6 46.4 37.5 46.4H55.5C55.5 46.4 65.6 46.6 65.6 36.6V20.1C65.6 20.1 67.1 10 47.4 10ZM37.3 15.8C39.1 15.8 40.6 17.3 40.6 19.1C40.6 20.9 39.1 22.4 37.3 22.4C35.5 22.4 34 20.9 34 19.1C34 17.3 35.5 15.8 37.3 15.8Z" fill="#3776AB"/>
+                    <path d="M48.6 86C67.7 86 66.5 77.7 66.5 77.7V69.1H48.3V66.5H73.8C73.8 66.5 86 67.9 86 48.6C86 29.3 75.4 30 75.4 30H69V39C69 39 69.4 49.6 58.5 49.6H40.5C40.5 49.6 30.4 49.4 30.4 59.4V75.9C30.4 75.9 28.9 86 48.6 86ZM58.7 80.2C56.9 80.2 55.4 78.7 55.4 76.9C55.4 75.1 56.9 73.6 58.7 73.6C60.5 73.6 62 75.1 62 76.9C62 78.7 60.5 80.2 58.7 80.2Z" fill="#FFD43B"/>
+                  </svg>
+                </div>
+                <span class="skill-label">Python</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon"><img src="assets/icons/Group 12.svg" alt="HTML5 logo"></div>
+                <span class="skill-label">HTML5</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon"><img src="assets/icons/Group 13.svg" alt="CSS3 logo"></div>
+                <span class="skill-label">CSS3</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon"><img src="assets/icons/Group.svg" alt="JavaScript logo"></div>
+                <span class="skill-label">JavaScript</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="76" height="72" viewBox="0 0 96 64" fill="none" aria-hidden="true">
+                    <path d="M27 14C15.4 14 6 22.1 6 32C6 41.9 15.4 50 27 50C38.6 50 48 41.9 48 32C48 22.1 38.6 14 27 14ZM69 14C57.4 14 48 22.1 48 32C48 41.9 57.4 50 69 50C80.6 50 90 41.9 90 32C90 22.1 80.6 14 69 14Z" stroke="#00878F" stroke-width="6"/>
+                    <path d="M20 32H34M62 32H76M69 25V39" stroke="#00878F" stroke-width="4.5" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="skill-label">Arduino</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <rect x="18" y="18" width="44" height="44" rx="6" fill="#1D1D1D" stroke="#000000" stroke-width="3"/>
+                    <path d="M28 6V18M40 6V18M52 6V18M28 62V74M40 62V74M52 62V74M6 28H18M6 40H18M6 52H18M62 28H74M62 40H74M62 52H74" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+                    <text x="40" y="45" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="13" font-weight="700">ESP</text>
+                  </svg>
+                </div>
+                <span class="skill-label">ESP32 / IoT</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon"><img src="assets/icons/git.svg" alt="Git logo"></div>
+                <span class="skill-label">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-subheading">Training &amp; Tools:</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <rect x="12" y="14" width="56" height="52" rx="6" fill="#2B5B84"/>
+                    <text x="40" y="47" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="22" font-weight="800">EC</text>
+                  </svg>
+                </div>
+                <span class="skill-label">Embedded C</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <rect x="10" y="14" width="60" height="52" rx="6" fill="#1E7A4C"/>
+                    <path d="M20 30H34L44 40H60M20 50H38L48 40" stroke="#F4D03F" stroke-width="3.5" stroke-linecap="round"/>
+                    <circle cx="20" cy="30" r="3.5" fill="#F4D03F"/>
+                    <circle cx="60" cy="40" r="3.5" fill="#F4D03F"/>
+                    <circle cx="20" cy="50" r="3.5" fill="#F4D03F"/>
+                  </svg>
+                </div>
+                <span class="skill-label">PCB Design</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <rect x="14" y="14" width="52" height="52" rx="4" stroke="#000000" stroke-width="3.5"/>
+                    <rect x="26" y="26" width="28" height="28" fill="#5949A3"/>
+                    <text x="40" y="44" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="11" font-weight="700">IC</text>
+                  </svg>
+                </div>
+                <span class="skill-label">VLSI / CMOS</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <path d="M24 56H57C63.6 56 69 50.6 69 44C69 37.9 64.4 32.9 58.5 32.1C56.4 23.4 48.6 17 39.2 17C28.2 17 19.3 25.9 19.3 36.9C19.3 37.4 19.3 37.8 19.4 38.3C14.6 39.7 11 44.2 11 49.5C11 53.1 14 56 17.6 56H24Z" fill="#4285F4"/>
+                  </svg>
+                </div>
+                <span class="skill-label">Cloud Basics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-subheading">Other Skills:</h3>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+                    <circle cx="34" cy="34" r="32" fill="#1D1D1D"/>
+                    <text x="34" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="24" font-weight="700">த</text>
+                  </svg>
+                </div>
+                <span class="skill-label">Tamil<span class="skill-sub">Native</span></span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+                    <circle cx="34" cy="34" r="32" fill="#1D1D1D"/>
+                    <text x="34" y="41" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="20" font-weight="700">EN</text>
+                  </svg>
+                </div>
+                <span class="skill-label">English<span class="skill-sub">Proficient</span></span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+                    <circle cx="34" cy="34" r="32" fill="#5949A3"/>
+                    <path d="M24 34L31 41L45 27" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="skill-label">Problem Solving</span>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <svg width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+                    <circle cx="34" cy="34" r="32" fill="#AC8E83"/>
+                    <path d="M23 44V40C23 36.7 27.5 34 34 34C40.5 34 45 36.7 45 40V44M34 30C37.3 30 40 27.3 40 24C40 20.7 37.3 18 34 18C30.7 18 28 20.7 28 24C28 27.3 30.7 30 34 30Z" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="skill-label">Team Leadership</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Banner + Dark Filter + 3-col Grid) -->
+    <section id="portfolio" class="portfolio-dark">
+      <div class="portfolio-banner">
+        <h2 class="boxed-heading">Portfolio</h2>
+      </div>
+
+      <div class="portfolio-tabs" role="tablist" aria-label="Filter portfolio items">
+        <button type="button" class="portfolio-tab" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button type="button" class="portfolio-tab" role="tab" aria-selected="false" data-filter="projects">Projects</button>
+        <button type="button" class="portfolio-tab" role="tab" aria-selected="false" data-filter="internships">Internships</button>
+        <button type="button" class="portfolio-tab" role="tab" aria-selected="false" data-filter="achievements">Achievements</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="work-tile" data-category="projects">
+          <div class="work-tile-content">
+            <p class="work-kicker">arduino uno · hc-sr04 · embedded c</p>
+            <h3 class="work-title">Ultrasonic Distance System</h3>
+            <p class="work-summary">Real-time object distance measurement using ultrasonic pulse-echo sensing and precision firmware output.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="ultrasonic">Details</button>
+              <a href="https://github.com/Sabareeswaran2005" target="_blank" rel="noopener noreferrer" class="pipe-btn">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-tile" data-category="projects">
+          <div class="work-tile-content">
+            <p class="work-kicker">esp32 · soil sensor · iot</p>
+            <h3 class="work-title">Smart Soil Moisture Monitor</h3>
+            <p class="work-summary">IoT-based soil moisture telemetry on ESP32 enabling efficient water management for smart agriculture.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="soil">Details</button>
+              <a href="https://github.com/Sabareeswaran2005" target="_blank" rel="noopener noreferrer" class="pipe-btn">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-tile" data-category="internships">
+          <div class="work-tile-content">
+            <p class="work-kicker">tech vedhu · united softtech · odugaatech</p>
+            <h3 class="work-title">Web, IoT &amp; Embedded Internships</h3>
+            <p class="work-summary">Hands-on internships across responsive HTML/CSS/JS interfaces, ESP/Arduino IoT, and Embedded C debugging.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="internships-tech">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-tile" data-category="internships">
+          <div class="work-tile-content">
+            <p class="work-kicker">smarted · sastra deemed university</p>
+            <h3 class="work-title">VLSI &amp; PCB Manufacturing</h3>
+            <p class="work-summary">Training in CMOS digital circuit design flow and industrial electronics PCB assembly processes.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="internships-hw">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-tile" data-category="achievements">
+          <div class="work-tile-content">
+            <p class="work-kicker">nit tiruchirappalli · mahendra · ramalinga</p>
+            <h3 class="work-title">Robotics &amp; Hackathons</h3>
+            <p class="work-summary">PROCOMPANION – Voyager robotics showcase at NIT Trichy, plus CODE GEN-Z and AIM&rsquo;25 hackathons.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="hackathons">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-tile" data-category="achievements">
+          <div class="work-tile-content">
+            <p class="work-kicker">papers · google cloud · microsoft learn</p>
+            <h3 class="work-title">Papers &amp; Certifications</h3>
+            <p class="work-summary">Technical paper presentations at Tagore Inst. &amp; Salem College alongside Cloud &amp; internship credentials.</p>
+            <div class="work-actions">
+              <button type="button" class="pipe-btn" data-detail="certs">Details</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="portfolio-more">And many more to come!</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="light-section">
+      <div class="container">
+        <div class="boxed-heading-wrap">
+          <h2 class="boxed-heading">Contact</h2>
+        </div>
+
+        <p class="centered-lead">
+          Open to internships, collaborative hardware/software builds, and entry-level opportunities. Reach out directly at <strong>sabareeshwaran17@gmail.com</strong> or send a message below.
+        </p>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg width="170" height="12" viewBox="0 0 170 12" fill="none">
+            <line x1="0" y1="6" x2="62" y2="6" stroke="currentColor" stroke-width="2"/>
+            <path d="M72 2L78 10L85 2L92 10L98 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="108" y1="6" x2="170" y2="6" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div>
+            <label for="contact-name" class="skip-link">Your Name</label>
+            <input id="contact-name" name="name" type="text" class="field-input" placeholder="ENTER YOUR NAME*" required>
+          </div>
+          <div>
+            <label for="contact-email" class="skip-link">Your Email</label>
+            <input id="contact-email" name="email" type="email" class="field-input" placeholder="ENTER YOUR EMAIL*" required>
+          </div>
+          <div>
+            <label for="contact-subject" class="skip-link">Subject</label>
+            <input id="contact-subject" name="subject" type="text" class="field-input" placeholder="SUBJECT / ORGANIZATION">
+          </div>
+          <div>
+            <label for="contact-message" class="skip-link">Your Message</label>
+            <textarea id="contact-message" name="message" class="field-textarea" placeholder="YOUR MESSAGE*" required></textarea>
+          </div>
+          <div class="form-submit-wrap">
+            <button type="submit" class="pipe-btn">Submit</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a href="#top" class="back-to-top">
+        <img src="assets/icons/ic_baseline-double-arrow.svg" alt="" width="16" height="16" aria-hidden="true">
+        <span>Back to Top</span>
+      </a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/Sabareeswaran2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sabareeswaran-m-" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="assets/icons/Vector-2.svg" alt="" width="28" height="28">
+        </a>
+        <a href="mailto:sabareeshwaran17@gmail.com" aria-label="Email">
+          <img src="assets/icons/Vector-10.svg" alt="" width="28" height="26">
+        </a>
+      </div>
+
+      <p class="footer-copy"><strong>&copy;2026 Sabareeswaran M</strong> All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Details Modal -->
+  <dialog id="detail-modal" class="detail-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h3 id="modal-title" class="modal-title"></h3>
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close details">Close</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

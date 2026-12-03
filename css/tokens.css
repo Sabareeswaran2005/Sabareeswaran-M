@@ -1,0 +1,40 @@
+/* Design tokens matched to Portfolio - Tomasz Gajda (Community) */
+
+:root {
+  /* Surfaces */
+  --bg-light: #d7d7d7;
+  --bg-radial: radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(26, 21, 21, 0) 0%,
+      rgba(1, 1, 1, 0.16) 100%
+    ),
+    #ffffff;
+  --bg-dark-hero: #000000;
+  --bg-banner: #1d1d1d;
+  --bg-footer: #1a1a1a;
+  --bg-card-dark: #141414;
+  --bg-tile-icon: #c4c4c4;
+
+  /* Ink */
+  --text-black: #000000;
+  --text-body: #050505;
+  --text-muted-light: #909090;
+  --text-muted-mid: #7c7c7c;
+  --text-white: #ffffff;
+  --text-on-dark: #e2e2e2;
+
+  /* Typography */
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-body: "Open Sans", system-ui, -apple-system, sans-serif;
+  --font-accent: "Raleway", "Montserrat", sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 68rem;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-pad: clamp(4.5rem, 8vw, 7rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-base: 300ms;
+}
